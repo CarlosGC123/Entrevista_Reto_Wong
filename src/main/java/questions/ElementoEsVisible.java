@@ -1,7 +1,7 @@
 package questions;
 
-import net.serenitybdd.screenplay.Question;
 import net.serenitybdd.screenplay.Actor;
+import net.serenitybdd.screenplay.Question;
 import net.serenitybdd.screenplay.targets.Target;
 
 import java.util.concurrent.TimeUnit;
