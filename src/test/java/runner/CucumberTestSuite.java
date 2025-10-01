@@ -9,7 +9,7 @@ import org.junit.runner.RunWith;
         features = "src/test/resources/features",
         plugin = {"pretty", "json:target/cucumber/cucumber.json"},
         glue = "stepdefinition",
-        tags = "@ENVIO_MENSAJES_SMS_CP001",
+        tags = "@ENVIO_MENSAJES_SMS_MASIVOS",
         snippets = CucumberOptions.SnippetType.CAMELCASE
 )
 public class CucumberTestSuite {

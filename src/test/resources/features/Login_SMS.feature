@@ -15,9 +15,26 @@ Feature: Google Messages
     Then valido el envio correcto del mensaje
 
     Examples:
-
       | Telefono  | Mensaje                       |
       | 987807442 | Hola Pablito este es una demo |
+
+  @ENVIO_MENSAJES_SMS_MASIVOS
+  Scenario Outline: Usuario envia un mensaje a traves de Google Messages
+    When envio los mensajes de texto
+      | Telefono  | Mensaje                              |
+      | 987807442 | Hola este es un mensaje automatizado |
+      | 984116698 | Hola este es un mensaje automatizado |
+      | 987807442 | Hola este es un mensaje automatizado |
+      | 987807442 | Hola este es un mensaje automatizado |
+      | 984116698 | Hola este es un mensaje automatizado |
+      | 987807442 | ola este es un mensaje automatizado  |
+      | 987807442 | Hola este es un mensaje automatizado |
+      | 984116698 | Hola este es un mensaje automatizado |
+      | 987807442 | ola este es un mensaje automatizado  |
+    Examples:
+      | Telefono  | Mensaje                       |
+      | 987807442 | Hola Pablito este es una demo |
+
 
 
 
