@@ -34,9 +34,9 @@ public class DarClick implements Task {
     @Override
     public <T extends Actor> void performAs(T actor){
         try {
-            actor.should(seeThat(ElementoEsVisible.EnElPage(target,20,2)));
+            actor.should(seeThat(ElementoEsVisible.EnElPage(target,20,3)));
             TimeUnit.SECONDS.sleep(3);
-            actor.should(seeThat(ElementoEsClickable.EnElPage(target,20,2)));
+            actor.should(seeThat(ElementoEsClickable.EnElPage(target,20,3)));
             System.out.println("Se hace click en el elemento : " + target.getName());
             actor.attemptsTo(Click.on(target));
         }
